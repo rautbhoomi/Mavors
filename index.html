@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvos OS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+
+    <!-- Wallpaper -->
+    <img src="./Marvos pic1.png"
+         alt="Wallpaper"
+         class="hero-image">
+
+    
+
+    <!-- Taskbar -->
+    <div class="taskbar">
+
+        <button class="start-btn" id="startBtn" title="Start">
+            <span class="logo">M</span>
+        </button>
+
+        <div class="taskbar-apps">
+            <button class="app" data-app="Files" title="Files">📁</button>
+            <button class="app" data-app="Browser" title="Browser">🌐</button>
+            <button class="app" data-app="Terminal" title="Terminal">⌨️</button>
+            <button class="app" data-app="Calculator" title="Calculator">🧮</button>
+            <button class="app" data-app="Settings" title="Settings">⚙️</button>
+        </div>
+
+        <div class="system-tray">
+            <span title="Network">◉</span>
+            <span title="Volume">🔊</span>
+            <span title="Battery">🔋</span>
+
+            <div class="clock">
+                <span id="time">00:00</span>
+                <small id="date">00/00/0000</small>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Start Menu -->
+    <div class="start-menu" id="startMenu">
+        <h2>Marvos</h2>
+        <p>Applications</p>
+
+<div class="start-apps">
+    <button data-app="Files">📁 Files</button>
+    <button data-app="Browser">🌐 Browser</button>
+    <button data-app="Gallery">🖼️ Gallery</button>
+    <button data-app="Calendar">📅 Calendar</button>
+    <button data-app="Notes">📝 Notes</button>
+    <button data-app="Terminal">⌨️ Terminal</button>
+    <button data-app="Settings">⚙️ Settings</button>
+</div>
+
+        </div>
+    </div>
+
+<!-- APPLICATION WINDOWS -->
+<div id="window-area"></div>
+
+<div class="taskbar-apps">
+
+    <button class="app" data-app="Files" title="Files">📁</button>
+    <button class="app" data-app="Browser" title="Browser">🌐</button>
+    <button class="app" data-app="Gallery" title="Gallery">🖼️</button>
+    <button class="app" data-app="Calendar" title="Calendar">📅</button>
+    <button class="app" data-app="Notes" title="Notes">📝</button>
+    <button class="app" data-app="Terminal" title="Terminal">⌨️</button>
+    <button class="app" data-app="Settings" title="Settings">⚙️</button>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
